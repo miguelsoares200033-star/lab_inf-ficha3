@@ -1,4 +1,4 @@
-Guia de comandos – Lab_Inf LESI
+Guia de comandos – Lab_Inf LESI (2026/2027)
 Grupo 9 - Atividade 3
 Elementos do grupo:
 - 32899 Miguel Filipe Libório Pereira Soares
