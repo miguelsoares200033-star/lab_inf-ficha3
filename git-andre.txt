@@ -1,0 +1,4 @@
+git status - Mostra o estado atual dos ficheiros no repositorio.
+git add - Adiciona alteracoes a area de preparacao (staging area).
+git commit - Guarda as alteracoes preparadas no historico local.
+
