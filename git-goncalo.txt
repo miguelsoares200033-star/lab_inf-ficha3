@@ -1,0 +1,4 @@
+git init - Cria um novo repositorio git na pasta atual
+git status - Mostra o estado dos ficheiros no repositorio
+git add - Adiciona ficheiros a area de preparacao para o proximo commit
+

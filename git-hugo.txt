@@ -1,0 +1,3 @@
+git add - escolhe as alterações que vão no próximo commit.
+git commit - guarda essas alterações.
+git push - envia a caixa passando os commits para o repositório remoto. 

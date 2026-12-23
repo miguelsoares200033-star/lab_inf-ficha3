@@ -1,0 +1,6 @@
+git clone - copia um repositorio.
+git pull - recebe e junta as novidades.
+git push - envia commits para o GitHub.
+git fetch - descarrega novidades sem as juntar.
+git fetch - descarrega novidades sem as juntar.
+git fetch - descarrega novidades sem as juntar.
