@@ -2,3 +2,4 @@ Linha de comandos
 pwd - mostra a pasta atual.
 ls -la - lista o conteudo, incluindo os itens escondidos.
 mkdir -p - cria pastas, incluindo as intermedias.
+cd - muda de pasta.
