@@ -1,0 +1,3 @@
+git restore - descarta alteracoes num ficheiro.
+git revert - anula um commit com um commit novo.
+git commit --amend - corrige o ultimo commit.
